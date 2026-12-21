@@ -138,6 +138,7 @@
 </head>
 <body>
     <div id="bg"></div>
+    <!-- 第一块玻璃面板：搜索 -->
     <div id="glass" class="glass-effect">
 
         <!-- 搜索框 + 清除按钮 整体居中 -->
@@ -164,6 +165,8 @@
             <button id="btn14" class="btn-base icon-btn" onclick="go(14)"></button>
             <button id="btn15" class="btn-base icon-btn" onclick="go(15)"></button>
             <button id="btn16" class="btn-base icon-btn" onclick="go(16)"></button>
+            <button id="btn17" class="btn-base icon-btn" onclick="go(17)"></button>
+            <button id="btn18" class="btn-base icon-btn" onclick="go(18)"></button>
         </div>
 
         <script>
@@ -253,6 +256,16 @@
                 icon: 'https://icon.horse/icon/autohome.com.cn',
                 url: 'https://www.autohome.com.cn/suzhou/?from=m',
                 searchUrl: 'https://sou.autohome.com.cn/zonghe?entry=42&error=0&pvareaid=6861421&mq=&charset=utf8&q='
+            }, {
+                name: '懂球帝',
+                icon: 'https://icon.horse/icon/dongqiu.org',
+                url: 'https://dongqiu.org',
+                searchUrl: 'https://dongqiu.org/search?q='
+            }, {
+                name: 'FreshRSS',
+                icon: 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij4KCTx0aXRsZT5Mb2dvIEZyZXNoUlNTPC90aXRsZT4KCTxjaXJjbGUgY3g9IjEyOCIgY3k9IjEyOCIgcj0iMTI4IiBmaWxsPSIjZmZmIi8+Cgk8Y2lyY2xlIGN4PSIxMjgiIGN5PSIxMjgiIHI9IjMzIiBmaWxsPSIjMDA2MmJlIi8+Cgk8ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwMDYyYmUiIHN0cm9rZS13aWR0aD0iMjQiPgoJCTxnIHN0cm9rZS1vcGFjaXR5PSIuMyI+CgkJCTxwYXRoIGQ9Ik0xMiAxMjhhMTE2IDExNiAwIDEgMSAxMTYgMTE2Ii8+CgkJCTxwYXRoIGQ9Ik01NCAxMjhhNzQgNzQgMCAxIDEgNzQgNzQiLz4KCQk8L2c+CgkJPHBhdGggZD0iTTEyOCAxMmExMTYgMTE2IDAgMCAxIDExNiAxMTZNMTI4IDU0YTc0IDc0IDAgMCAxIDc0IDc0Ii8+Cgk8L2c+Cjwvc3ZnPgo="',
+                url: 'https://mumia.lovestoblog.com/freshrss',
+                searchUrl: 'https://mumia.lovestoblog.com/freshrss/p/i/?a=normal&search='
             }];
 
             for (var i = 0; i < sites.length; i++) {
@@ -286,15 +299,12 @@
 
     </div>
 
-    <!-- 第二个玻璃面板 -->
+    <!-- 第二块玻璃面板：连接 -->
     <div id="glass2" class="glass-effect">
         <div class="btn-wrap">
             <!-- 第一排：我的 -->
             <a class="btn-base icon-btn" href="https://mumia.thevibehosting.com/freellmapi/" target="_blank" title="我的">
                 <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij4KICA8IS0tIEZyZWVMTE1BUEkgbWFyazogdGhlIGJyYW5kIGRvdCBpbnNpZGUgYSBicm9rZW4gcm91dGluZyByaW5nLgogICAgICAgVGhlIGdhcCBpbiB0aGUgcmluZyBpcyB0aGUgImZhbGxiYWNrIiDigJQgdHJhZmZpYyByZS1yb3V0ZXMgYXJvdW5kIGl0LiAtLT4KICA8cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iIzA5MDkwYiIvPgogIDxjaXJjbGUgY3g9IjMyIiBjeT0iMzIiIHI9IjkuNSIgZmlsbD0iI2ZhZmFmYSIvPgogIDxjaXJjbGUgY3g9IjMyIiBjeT0iMzIiIHI9IjE4IiBmaWxsPSJub25lIiBzdHJva2U9IiNmYWZhZmEiIHN0cm9rZS1vcGFjaXR5PSIuNCIKICAgICAgICAgIHN0cm9rZS13aWR0aD0iMy41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1kYXNoYXJyYXk9Ijg2IDI3IgogICAgICAgICAgdHJhbnNmb3JtPSJyb3RhdGUoLTYwIDMyIDMyKSIvPgo8L3N2Zz4K" width="28" height="28" alt="我的">
-            </a>
-            <a class="btn-base icon-btn" href="https://mumia.lovestoblog.com/freshrss" target="_blank" title="FreshRSS">
-                <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij4KCTx0aXRsZT5Mb2dvIEZyZXNoUlNTPC90aXRsZT4KCTxjaXJjbGUgY3g9IjEyOCIgY3k9IjEyOCIgcj0iMTI4IiBmaWxsPSIjZmZmIi8+Cgk8Y2lyY2xlIGN4PSIxMjgiIGN5PSIxMjgiIHI9IjMzIiBmaWxsPSIjMDA2MmJlIi8+Cgk8ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwMDYyYmUiIHN0cm9rZS13aWR0aD0iMjQiPgoJCTxnIHN0cm9rZS1vcGFjaXR5PSIuMyI+CgkJCTxwYXRoIGQ9Ik0xMiAxMjhhMTE2IDExNiAwIDEgMSAxMTYgMTE2Ii8+CgkJCTxwYXRoIGQ9Ik01NCAxMjhhNzQgNzQgMCAxIDEgNzQgNzQiLz4KCQk8L2c+CgkJPHBhdGggZD0iTTEyOCAxMmExMTYgMTE2IDAgMCAxIDExNiAxMTZNMTI4IDU0YTc0IDc0IDAgMCAxIDc0IDc0Ii8+Cgk8L2c+Cjwvc3ZnPgo=" width="28" height="28" alt="FreshRSS">
             </a>
             <div style="flex-basis:100%;height:0"></div>
             <!-- 第二排：生活类 -->
@@ -359,9 +369,6 @@
             </a>
             <a class="btn-base icon-btn" href="https://www.kdocs.cn/latest" target="_blank" title="金山文档">
                 <img src="https://p0.qhimg.com/t11cede5e7be9768d71a0897aa7.png" width="28" height="28" loading="lazy" alt="金山文档">
-            </a>
-            <a class="btn-base icon-btn" href="https://dongqiu.org" target="_blank" title="懂球帝">
-                <img src="https://icon.horse/icon/dongqiu.org" width="28" height="28" loading="lazy" alt="懂球帝">
             </a>
             <a class="btn-base icon-btn" href="https://human-atlas.pudone.com" target="_blank" title="Human Atlas">
                 <img src="https://pudone.com/favicon.ico" width="28" height="28" loading="lazy" alt="Human Atlas">
